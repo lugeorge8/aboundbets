@@ -15,16 +15,16 @@ export default function Home() {
           </div>
           <div className="flex items-center gap-2">
             <Link
-              href="#"
+              href="/login"
               className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-zinc-200 hover:bg-white/10"
             >
-              Log in (soon)
+              Log in
             </Link>
             <Link
-              href="#"
+              href="/signup"
               className="rounded-full bg-teal-500 px-4 py-2 text-sm font-semibold text-zinc-950 hover:opacity-90"
             >
-              Create market (soon)
+              Sign up (invite)
             </Link>
           </div>
         </div>
